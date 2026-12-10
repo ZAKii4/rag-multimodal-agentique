@@ -122,3 +122,13 @@ git status
 - Modèle de base du Transformer : N=6, d_model=512, d_ff=2048, h=8, d_k=d_v=64, dropout 0.1, label smoothing 0.1, warmup 4000, Adam, 8 GPU P100, BLEU EN-DE base 27.3.
 - Figures : architecture (page 3), Scaled Dot-Product Attention et Multi-Head Attention (page 4).
 - Question hors document : réponse sans outil (capitale du Maroc, GPT-4/MMLU) ; information absente dans le sujet (ROUGE CNN/DailyMail) : appel de l'outil puis constat d'absence (avec auto-correction observée sur `qwen3:8b` en `reasoning=False`).
+
+## 12. Livraison
+
+- **Date** : 2026-12-10.
+- **Commits locaux sur `main` (non poussés)** :
+  - `97aa212` (`97aa2129089585318da58c71e1a15fcca1c06546`) — *Ajoute ipywidgets et langchain aux dépendances* (`pyproject.toml`, `uv.lock`).
+  - `6a5bcbc` (`6a5bcbca6670d7c5fd1b7da776cd2df71d73c625`) — *Ajoute les tests complémentaires et la mémoire LangGraph* (`rag_multimodal_agentique.ipynb`, `rag_multimodal_agentique.pdf`, `CONTEXTE_PROJET.md`, `.gitignore`).
+- **Dossier de travail définitif** : `~/dev/rag-mm-ag` (`/Users/zakiii/dev/rag-mm-ag`).
+- **Dossier iCloud d'origine** (`/Users/zakiii/Documents/Projets (déplacés du dossier perso)/rag_multimodal_agentique /rag-mm-ag/`) : utilisé uniquement comme **copie de sauvegarde des 3 fichiers livrables** (`rag_multimodal_agentique.ipynb`, `rag_multimodal_agentique.pdf`, `CONTEXTE_PROJET.md`), vérifiés par `shasum -a 256` (versions antérieures archivées dans `~/dev/rag-mm-ag/_backup/icloud_avant_copie/`).
+
