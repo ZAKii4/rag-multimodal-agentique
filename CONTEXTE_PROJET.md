@@ -9,7 +9,7 @@
 ## 1. Qui, quoi, pourquoi
 
 - **Utilisateur** : étudiant ingénieur en IA (EMSI, 5IIR). Travail rendu pour le cours du Pr. Youssfi.
-- **Sujet** : TP « RAG Multimodal Agentique » sur l'article *Attention Is All You Need* (arXiv v7).
+- **Sujet** : TP « RAG Multimodal Agentique » sur l'article *Attention Is All You Need* (édition NIPS 2017, 11 pages et 3 tableaux).
 - **Livrable** : un notebook Jupyter en **français**, avec une cellule Markdown « Interprétation » après chaque cellule de code, plus un export PDF et un compte rendu (synthèse en fin de notebook).
 - **Langue** : tout texte destiné à l'étudiant (Markdown, commentaires, explications) est en français. Les requêtes envoyées à l'outil de recherche sont en **anglais** (le document est en anglais).
 
@@ -23,9 +23,9 @@
 6. Agent ReAct avec LangGraph : MIND (LLM) + BODY (outil), graphe composé et compilé.
 7. Tests de requêtes multimodales complexes et analyse du comportement de l'agent.
 
-## 3. Arborescence et emplacement définitif (`/Users/zakiii/dev/rag-mm-ag`)
+## 3. Arborescence et emplacement définitif (`~/dev/rag-mm-ag`)
 
-> **Emplacement de travail définitif** : `/Users/zakiii/dev/rag-mm-ag` (hors `~/Documents` / iCloud Drive). Le dossier d'origine sous `~/Documents` a été laissé intact et ne doit pas être utilisé pour exécuter de code (`dataless` / `Errno 60`).
+> **Emplacement de travail définitif** : `~/dev/rag-mm-ag` (hors `~/Documents` / iCloud Drive). Le dossier d'origine sous `~/Documents` a été laissé intact et ne doit pas être utilisé pour exécuter de code (`dataless` / `Errno 60`).
 
 ```
 ~/dev/rag-mm-ag/
@@ -40,7 +40,7 @@
 └── CONTEXTE_PROJET.md               # ce fichier
 ```
 
-Environnement : macOS (Darwin), CPU uniquement, Python 3.11, géré par **uv** (`uv sync`, `uv run`). Kernelspec utilisateur enregistré : `ragvenv` (`/Users/zakiii/Library/Jupyter/kernels/ragvenv`).
+Environnement : macOS (Darwin), CPU uniquement, Python 3.11, géré par **uv** (`uv sync`, `uv run`). Kernelspec utilisateur enregistré : `ragvenv` (`~/Library/Jupyter/kernels/ragvenv`).
 Dépendances clés : chromadb, open-clip-torch, torch, pymupdf, pillow, langchain(-core/-ollama/-text-splitters), langgraph, ipykernel, ipywidgets, matplotlib ; dev : nbconvert, nbformat.
 LLM locaux via **Ollama** (tous trois installés et vérifiés via `ollama list`) : `qwen3:8b` (agent), `qwen2.5vl:3b` (description d'images) et `mxbai-embed-large` (second index texte).
 
@@ -129,6 +129,15 @@ git status
 - **Commits locaux sur `main` (non poussés)** :
   - `97aa212` (`97aa2129089585318da58c71e1a15fcca1c06546`) — *Ajoute ipywidgets et langchain aux dépendances* (`pyproject.toml`, `uv.lock`).
   - `6a5bcbc` (`6a5bcbca6670d7c5fd1b7da776cd2df71d73c625`) — *Ajoute les tests complémentaires et la mémoire LangGraph* (`rag_multimodal_agentique.ipynb`, `rag_multimodal_agentique.pdf`, `CONTEXTE_PROJET.md`, `.gitignore`).
-- **Dossier de travail définitif** : `~/dev/rag-mm-ag` (`/Users/zakiii/dev/rag-mm-ag`).
-- **Dossier iCloud d'origine** (`/Users/zakiii/Documents/Projets (déplacés du dossier perso)/rag_multimodal_agentique /rag-mm-ag/`) : utilisé uniquement comme **copie de sauvegarde des 3 fichiers livrables** (`rag_multimodal_agentique.ipynb`, `rag_multimodal_agentique.pdf`, `CONTEXTE_PROJET.md`), vérifiés par `shasum -a 256` (versions antérieures archivées dans `~/dev/rag-mm-ag/_backup/icloud_avant_copie/`).
+- **Dossier de travail définitif** : `~/dev/rag-mm-ag`.
+- **Dossier iCloud d'origine** (`~/Documents/Projets (déplacés du dossier perso)/rag_multimodal_agentique /rag-mm-ag/`) : utilisé uniquement comme **copie de sauvegarde des 3 fichiers livrables** (`rag_multimodal_agentique.ipynb`, `rag_multimodal_agentique.pdf`, `CONTEXTE_PROJET.md`), vérifiés par `shasum -a 256` (versions antérieures archivées dans `~/dev/rag-mm-ag/_backup/icloud_avant_copie/`).
 
+## 13. MaintiDoc (première partie du projet)
+
+Assistant documentaire pour techniciens de maintenance, dans le dossier `maintidoc/`, sur la branche `maintidoc`. Le notebook du TP n'est pas modifié.
+
+- **Pile** : LlamaIndex, PGVector (PostgreSQL 17, port 5433), `mxbai-embed-large`, CLIP, `qwen3:8b` et `qwen2.5vl:3b` via Ollama, LangChain, Streamlit.
+- **Documents** : chapitre 1 du manuel FAA-H-8083-30B (domaine public, accès technicien, document par défaut) et l'article du TP (accès public, tests de non-régression).
+- **État au 31 décembre 2026** : 36 tests réussis ; bon passage dans les 5 premiers pour 12 questions sur 12 (manuel) et 16 sur 17 (article).
+- **Point d'entrée** : `maintidoc/README.md`. Les choix sont dans `maintidoc/DECISIONS.md`, le suivi dans `maintidoc/JOURNAL.md`.
+- **Suite** : `maintidoc/docs/PLAN_ETAPE2.md`.

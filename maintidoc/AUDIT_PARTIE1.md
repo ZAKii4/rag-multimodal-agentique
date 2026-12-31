@@ -1,7 +1,7 @@
 # AUDIT DE LA PARTIE 1 — État réel de l'existant avant la Partie 2 (`MaintiDoc`)
 
 - **Date de l'audit** : 2026-12-10
-- **Périmètre inspecté** : `/Users/zakiii/dev/rag-mm-ag` (dossier de travail), `/Users/zakiii/dev`, et `/Users/zakiii/Documents/Projets (déplacés du dossier perso)/` (en lecture seule des métadonnées et empreintes).
+- **Périmètre inspecté** : `~/dev/rag-mm-ag` (dossier de travail), `~/dev`, et `~/Documents/Projets (déplacés du dossier perso)/` (en lecture seule des métadonnées et empreintes).
 - **Mode d'exécution** : lecture seule stricte (aucune installation, aucun service démarré, aucune modification du code ou du notebook, aucun commit).
 - **Référentiels utilisés** :
   - **R1** : Énoncé de la *Première partie* (6 exigences, détaillées en 9 sous-exigences `1`, `2a`, `2b`, `2c`, `3a`, `3b`, `4`, `5`, `6` conformément à `maintidoc/SPEC.md` §1).
@@ -71,8 +71,8 @@
 ### A.2 Dossier parent d'origine (iCloud) et `~/dev`
 
 Inspection par `find ... -maxdepth 3` (hors `.venv`, `.git`, `node_modules`) :
-1. **`/Users/zakiii/dev`** : ne contient **que** `/Users/zakiii/dev/rag-mm-ag` (modifié le `2026-12-10 09:44`). Aucun autre projet dans `~/dev`.
-2. **`/Users/zakiii/Documents/Projets (déplacés du dossier perso)/rag_multimodal_agentique /`** :
+1. **`~/dev`** : ne contient **que** `~/dev/rag-mm-ag` (modifié le `2026-12-10 09:44`). Aucun autre projet dans `~/dev`.
+2. **`~/Documents/Projets (déplacés du dossier perso)/rag_multimodal_agentique /`** :
    - `rag-mm-ag/` (`2026-12-10 03:11`) : copie d'origine du dépôt du notebook (avec les 3 fichiers livrables synchronisés le `2026-12-10 02:18–02:19`).
    - `Feuille de route du projet IA Générative Multi Modale et Agentique.pdf` (`2026-12-10 09:45`, `1 912 395 octets`) : énoncé/feuille de route PDF du Pr. Youssfi.
    - `sauvegarde-rag-mm-ag-2026-11-26/` (`2026-11-25 / 2026-12-02`) : sauvegarde ancienne du même TP contenant une version antérieure du notebook (`555 322 octets`), un `README.md` vide (`0 octet`), un `main.py` minimal d'initialisation `uv` (`87 octets`) et `pdfs/attention_is_all_you_need.pdf`.
