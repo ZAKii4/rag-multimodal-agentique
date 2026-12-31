@@ -138,6 +138,6 @@ Assistant documentaire pour techniciens de maintenance, dans le dossier `maintid
 
 - **Pile** : LlamaIndex, PGVector (PostgreSQL 17, port 5433), `mxbai-embed-large`, CLIP, `qwen3:8b` et `qwen2.5vl:3b` via Ollama, LangChain, Streamlit.
 - **Documents** : chapitre 1 du manuel FAA-H-8083-30B (domaine public, accès technicien, document par défaut) et l'article du TP (accès public, tests de non-régression).
-- **État au 31 décembre 2026** : 42 tests réussis ; bon passage dans les 5 premiers pour 12 questions sur 12 (manuel) et 16 sur 17 (article).
+- **État au 31 décembre 2026** : 47 tests réussis ; bon passage dans les 5 premiers pour 13 questions sur 13 (manuel) et 16 sur 17 (article).
 - **Point d'entrée** : `maintidoc/README.md`. Les choix sont dans `maintidoc/DECISIONS.md`, le suivi dans `maintidoc/JOURNAL.md`.
 - **Suite** : `maintidoc/docs/PLAN_ETAPE2.md`.
